@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "titulo": "Aprendendo Next.js 15",
+    "autor": "Geovany",
+    "data": "2026-05-18",
+    "descricao": "Introdução ao App Router do Next.js 15.",
+    "conteudo": "O Next.js 15 trouxe melhorias importantes no App Router e nos Server Components."
+  },
+  {
+    "id": 2,
+    "titulo": "SEO Dinâmico no Next.js",
+    "autor": "Geovany",
+    "data": "2026-05-19",
+    "descricao": "Como criar metadata dinâmica utilizando generateMetadata.",
+    "conteudo": "O generateMetadata permite criar títulos e descrições específicas para cada página."
+  },
+  {
+    "id": 3,
+    "titulo": "Rotas Dinâmicas com Slug",
+    "autor": "Geovany",
+    "data": "2026-05-20",
+    "descricao": "Entendendo rotas dinâmicas no App Router.",
+    "conteudo": "As rotas dinâmicas permitem criar páginas automaticamente usando parâmetros."
+  }
+]
